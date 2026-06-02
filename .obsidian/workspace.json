@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "09f5038b07f121c0",
+    "type": "split",
+    "children": [
+      {
+        "id": "1c32396a4488f6ef",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "352c7f10471a1af9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "definitionen/login/benutzeranmeldung.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "benutzeranmeldung"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "13f93b431a06d6df",
+    "type": "split",
+    "children": [
+      {
+        "id": "4c9f14e187bb385b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8ba4a40b180cb3e3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Dateiexplorer"
+            }
+          },
+          {
+            "id": "78aca9a416634334",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Suchen"
+            }
+          },
+          {
+            "id": "58d7899180202534",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Lesezeichen"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8f9c8a1ef8e9a7d1",
+    "type": "split",
+    "children": [
+      {
+        "id": "645b8b0c90dbd963",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e667e1905b45962b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "definitionen/login/benutzeranmeldung.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rückverweise auf benutzeranmeldung"
+            }
+          },
+          {
+            "id": "d59d045213e2ad9c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "definitionen/login/benutzeranmeldung.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Ausgehende Links von benutzeranmeldung öffnen"
+            }
+          },
+          {
+            "id": "9647b4f65475412b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9cdcb474cfb069c4",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Alle Eigenschaften"
+            }
+          },
+          {
+            "id": "9eaf2720187011a1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "definitionen/login/benutzeranmeldung.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Gliederung von benutzeranmeldung"
+            }
+          },
+          {
+            "id": "85b367aeddb7d9c5",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Schnellauswahl öffnen": false,
+      "graph:Graph-Ansicht öffnen": false,
+      "canvas:Neuen Canvas erstellen": false,
+      "daily-notes:Heutige Notiz öffnen": false,
+      "templates:Vorlage einfügen": false,
+      "command-palette:Befehlspalette öffnen": false,
+      "bases:Neue Base erstellen": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "352c7f10471a1af9",
+  "lastOpenFiles": [
+    "definitionen/login/passwort-zuruecksetzen.md",
+    "definitionen/login/benutzeranmeldung.md",
+    "definitionen/reporting/datenexport.md",
+    "definitionen/reporting/datenexport.md.tmp.7048.c853d3d64cfc",
+    "definitionen/login/passwort-zuruecksetzen.md.tmp.7048.6e5f6c786b7c",
+    "definitionen/login/benutzeranmeldung.md.tmp.7048.c880e17d1d1b",
+    "definitionen/reporting/datenexport.md.tmp.22796.6fe25d304cce",
+    "definitionen/reporting",
+    "definitionen/login/passwort-zuruecksetzen.md.tmp.22796.ba431aad876a",
+    "definitionen/login",
+    "definitionen"
+  ]
+}
